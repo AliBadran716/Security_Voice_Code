@@ -1,0 +1,9 @@
+PyQt5
+numpy
+pandas
+scipy
+matplotlib
+librosa
+scikit-learn
+fastdtw
+pyaudio

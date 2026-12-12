@@ -50,18 +50,22 @@ VoiceLock offers a comprehensive and versatile solution for access control, leve
 ## How to Use
 
 1. **Clone this repository** to your local machine.
-2. **Install the required dependencies** (`numpy`, `matplotlib`, `scipy`, `librosa`).
-3. **Run the `main.py` file**.
-4. **Use the application interface** to load a signal, adjust sampling frequency, add noise, and visualize the sampled and recovered signals.
-5. **Experiment with different scenarios** and observe the effects on signal recovery.
+2. **Install the dependencies:** `pip install -r requirements.txt` (PyAudio needs PortAudio: `brew install portaudio` on macOS, `sudo apt install portaudio19-dev` on Ubuntu).
+3. **Run** `python main.py`.
+4. **Pick a mode:** Security Voice Code (a passphrase) or Security Voice Fingerprint (choose which of the saved speakers are allowed).
+5. **Record** a sample with the app and see whether access is granted, along with the match scores for each sentence and speaker.
+
+The trained Random Forest model (`model.pkl`) and feature scaler (`scaler.pkl`) are included. To retrain them, run `machine_learning_to_recognise_voice.ipynb` on the recordings in `voice_data_base/`.
 
 ## Dependencies
 
-- Python 
-- NumPy
-- Matplotlib
-- SciPy
+- Python 3
+- PyQt5
+- NumPy, Pandas, SciPy, Matplotlib
 - Librosa
+- scikit-learn
+- fastdtw
+- PyAudio
 
 ## Contributors <a name = "Contributors"></a>
 
